@@ -22,7 +22,9 @@
             "tsConfig": "tsconfig.app.json",
             "assets": [
               "src/favicon.ico",
-              "src/assets"
+              "src/assets",
+              { "glob": "index.html", "input": "src/privacy", "output": "privacy" },
+              { "glob": "index.html", "input": "src/terms", "output": "terms" }
             ],
             "styles": [
               "src/styles.css",
